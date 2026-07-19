@@ -1,41 +1,41 @@
 # 🏠 Hoonian - Property Marketplace & Bidding Platform
 
-Hoonian adalah platform marketplace properti dengan sistem bidding yang memungkinkan pengguna untuk menawar properti secara real-time dan menghasilkan invoice otomatis untuk transaksi yang berhasil.
+Hoonian is a property marketplace platform with a bidding system that allows users to bid on properties in real-time and automatically generates invoices for successful transactions.
 
 ## ✨ Features
 
 ### 🏘️ Property Management
-- **Property Listings**: Browse dan search properti
-- **Property Details**: Informasi lengkap properti dengan galeri foto
-- **Property Types**: Rumah, Apartemen, Tanah, dll
-- **Owner Management**: Kelola properti yang Anda miliki
+- **Property Listings**: Browse and search properties
+- **Property Details**: Complete property details with a photo gallery
+- **Property Types**: House, Apartment, Land, etc.
+- **Owner Management**: Manage the properties you own
 
 ### 💰 Bidding System
-- **Real-time Bidding**: Sistem penawaran real-time
+- **Real-time Bidding**: Real-time bidding system
 - **Bid Status**: Leading, Outbid, Accepted
-- **Bid Management**: Kelola bid masuk dan keluar
-- **Auto Status Update**: Status otomatis berubah saat ada bid baru
+- **Bid Management**: Manage incoming and outgoing bids
+- **Auto Status Update**: Status automatically changes when a new bid is placed
 
 ### 📄 Invoice System
-- **Auto Generate**: Invoice otomatis untuk transaksi accepted
-- **PDF Export**: Download invoice dalam format PDF professional
-- **Tax Calculation**: Perhitungan pajak otomatis (10%)
-- **Payment Tracking**: Track status pembayaran
+- **Auto Generate**: Automatic invoice generation for accepted transactions
+- **PDF Export**: Download invoices in professional PDF format
+- **Tax Calculation**: Automatic tax calculation (10%)
+- **Payment Tracking**: Track payment status
 - **Invoice Status**: Draft, Sent, Paid, Overdue
 
 ### 👥 User Management
-- **User Registration**: Daftar dengan email atau Google OAuth
-- **User Profiles**: Kelola profil pengguna
-- **Role Management**: Admin dan User roles
-- **Google OAuth**: Login cepat dengan Google
+- **User Registration**: Register with email or Google OAuth
+- **User Profiles**: Manage user profiles
+- **Role Management**: Admin and User roles
+- **Google OAuth**: Fast login with Google
 
 ### 🎛️ Admin Dashboard
-- **Dashboard Analytics**: Statistik transaksi dan properti
-- **User Management**: Kelola semua user
-- **Property Management**: Kelola semua properti
-- **Transaction Management**: Monitor semua transaksi
-- **Invoice Management**: Generate dan kelola invoice
-- **DataTables**: Export data ke Excel, PDF, Print
+- **Dashboard Analytics**: Transaction and property statistics
+- **User Management**: Manage all users
+- **Property Management**: Manage all properties
+- **Transaction Management**: Monitor all transactions
+- **Invoice Management**: Generate and manage invoices
+- **DataTables**: Export data to Excel, PDF, Print
 
 ## 🛠️ Tech Stack
 
@@ -67,18 +67,18 @@ Hoonian adalah platform marketplace properti dengan sistem bidding yang memungki
 
 ### 🚀 Quick Start (Recommended)
 
-**Untuk deployment di server, baca:** [`SERVER_DEPLOYMENT.md`](SERVER_DEPLOYMENT.md) ⭐
+**For server deployment, read:** [`SERVER_DEPLOYMENT.md`](SERVER_DEPLOYMENT.md) ⭐
 
 ```bash
 # 1. Setup environment
 cp .env.example .env
-nano .env  # Edit konfigurasi
+nano .env  # Edit configuration
 
-# 2. Jalankan dengan Docker
+# 2. Run with Docker
 chmod +x docker.sh
 ./docker.sh setup
 
-# 3. Akses aplikasi
+# 3. Access application
 # http://localhost:8004
 ```
 
@@ -127,24 +127,24 @@ Access: http://localhost:8000
 
 ### Docker Deployment
 
-**📖 Dokumentasi Lengkap:**
-- **[Quick Start](QUICKSTART.md)** - Panduan singkat 5 menit
-- **[Server Deployment](SERVER_DEPLOYMENT.md)** - Panduan lengkap deployment di server (Bahasa Indonesia)
-- **[Docker Deployment](DOCKER_DEPLOYMENT.md)** - Dokumentasi detail Docker
+**📖 Complete Documentation:**
+- **[Quick Start](QUICKSTART.md)** - 5-minute quick guide
+- **[Server Deployment](SERVER_DEPLOYMENT.md)** - Complete guide for server deployment (Indonesian)
+- **[Docker Deployment](DOCKER_DEPLOYMENT.md)** - Detailed Docker documentation
 
-#### Quick Start dengan Docker
+#### Quick Start with Docker
 ```bash
 # Setup environment
 cp .env.example .env
 
-# Edit .env dengan konfigurasi Docker
-# DB_HOST=mariadb (atau host.docker.internal untuk external DB)
+# Edit .env with Docker configuration
+# DB_HOST=mariadb (or host.docker.internal for external DB)
 # REDIS_HOST=redis
 
 # Build and start
 ./docker.sh setup
 
-# Atau manual:
+# Or manually:
 docker compose build
 docker compose up -d
 docker compose exec app php artisan migrate --force
@@ -164,16 +164,16 @@ Access: http://localhost:8004
 
 ## 📚 Documentation
 
-- **[🚀 Quick Start](QUICKSTART.md)** - Mulai dalam 5 menit
-- **[🖥️ Server Deployment](SERVER_DEPLOYMENT.md)** - Panduan deployment lengkap (ID)
-- **[🐳 Docker Deployment](DOCKER_DEPLOYMENT.md)** - Detail Docker setup
-- **[📄 Invoice System](INVOICE_SYSTEM.md)** - Sistem invoice & PDF
-- **[🗄️ External Database](EXTERNAL_DATABASE.md)** - Setup database eksternal
-- **[⚡ Quick Deploy](QUICK_DEPLOY.md)** - Deploy cepat ke server
+- **[🚀 Quick Start](QUICKSTART.md)** - Get started in 5 minutes
+- **[🖥️ Server Deployment](SERVER_DEPLOYMENT.md)** - Complete deployment guide (ID)
+- **[🐳 Docker Deployment](DOCKER_DEPLOYMENT.md)** - Detailed Docker setup
+- **[📄 Invoice System](INVOICE_SYSTEM.md)** - Invoice & PDF system
+- **[🗄️ External Database](EXTERNAL_DATABASE.md)** - External database setup
+- **[⚡ Quick Deploy](QUICK_DEPLOY.md)** - Quick deploy to server
 
 ## 🔑 Default Credentials
 
-Setelah seeding database:
+After database seeding:
 
 **Admin Account:**
 - Email: admin@hoonian.com
@@ -183,52 +183,52 @@ Setelah seeding database:
 - Email: user@hoonian.com
 - Password: password
 
-⚠️ **Penting**: Ubah password default di production!
+⚠️ **Important**: Change default passwords in production!
 
 ## 🎯 Usage Guide
 
-### Untuk User
+### For Users
 
 1. **Register/Login**
-   - Daftar dengan email atau Google OAuth
-   - Verifikasi email (jika diperlukan)
+   - Register with email or Google OAuth
+   - Verify email (if required)
 
 2. **Browse Properties**
-   - Lihat daftar properti
-   - Filter berdasarkan type, harga, lokasi
-   - Lihat detail properti
+   - View property listings
+   - Filter by type, price, location
+   - View property details
 
 3. **Place Bid**
-   - Klik "Place Bid" pada properti
-   - Bid otomatis menggunakan harga properti
-   - Status bid: Leading/Outbid
+   - Click "Place Bid" on a property
+   - Bid automatically using the property price
+   - Bid status: Leading/Outbid
 
 4. **Manage Bids**
-   - Lihat bid yang masuk (selling)
-   - Lihat bid yang keluar (buying)
-   - Accept/Decline bid
+   - View incoming bids (selling)
+   - View outgoing bids (buying)
+   - Accept/Decline bids
 
-### Untuk Admin
+### For Admins
 
 1. **Dashboard**
-   - Lihat statistik keseluruhan
-   - Monitor aktivitas terbaru
+   - View overall statistics
+   - Monitor recent activity
 
 2. **Manage Properties**
-   - CRUD properti
-   - Upload gambar properti
-   - Set status properti
+   - CRUD properties
+   - Upload property images
+   - Set property status
 
 3. **Manage Transactions**
-   - Monitor semua transaksi
-   - Filter berdasarkan status, tanggal
+   - Monitor all transactions
+   - Filter by status, date
    - Export data
 
 4. **Generate Invoice**
-   - Pilih transaksi accepted
-   - Klik "Generate Invoice"
-   - PDF otomatis ter-download
-   - Mark as paid setelah pembayaran
+   - Select accepted transaction
+   - Click "Generate Invoice"
+   - PDF automatically downloaded
+   - Mark as paid after payment
 
 ## 🔧 Configuration
 
@@ -257,7 +257,7 @@ GOOGLE_REDIRECT_URI=
 
 ### Invoice Tax Rate
 
-Edit di `app/Http/Controllers/InvoiceController.php`:
+Edit in `app/Http/Controllers/InvoiceController.php`:
 ```php
 $taxRate = 10; // 10% tax
 ```
